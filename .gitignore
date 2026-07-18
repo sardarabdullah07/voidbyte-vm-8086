@@ -1,0 +1,31 @@
+# Build Artifacts
+*.bin
+*.com
+*.exe
+*.obj
+*.o
+*.out
+
+# Assembler Listing and Debug Files
+*.lst
+*.map
+*.dbg
+*.sym
+
+# Temporary and Backup Files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Emulator Specific (e.g., emu8086)
+# If you use emu8086, it may create virtual drive folders or state files
+/VirtualDrive/
+*.ini
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
